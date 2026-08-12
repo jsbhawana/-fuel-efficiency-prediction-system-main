@@ -1,0 +1,6 @@
+{
+  "name": "Fuel Efficiency Prediction System & OBD-II Dashboard",
+  "description": "An interactive Machine Learning prediction system and OBD-II vehicle telemetry dashboard with dark/light themes, model comparisons, and comprehensive Python source code documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
